@@ -1,0 +1,140 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+venv/
+ENV/
+env/
+.venv
+
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+npm-debug.log
+yarn-error.log
+.next/
+.nuxt/
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.pdb
+
+# AI Models & Weights
+weights/
+models/
+*.pt
+*.pth
+*.h5
+*.pb
+yolov8*.pt
+deepface_weights/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Test coverage
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.tox/
+
+# Misc
+.env.example
+config.local.py
+secrets.json
+
+
+# Uploads & Storage
+uploads/
+storage/
+public/uploads/
+static/uploads/
+
+# Frontend specific
+Frontend/dist/
+Frontend/build/
+Frontend/.parcel-cache/
+Frontend/.cache/
+
+# Backend specific
+Backend/instance/
+Backend/logs/
+Backend/alembic/versions/__pycache__/
+
+# IDE Python stuff
+.pytype/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Cython debug symbols
+cython_debug/
+
+# Project specific
+.backup/
+backup/
+*.bak
+old/
+deprecated/
+
+# Cloudinary cache
+.cloudinary_cache/
+
+# Export files (but keep structure)
+export_data/*.json
+export_data/*.csv
+!export_data/.gitkeep
+
+# Lock files (optional - uncomment if needed)
+# package-lock.json
+# yarn.lock
+
+# Large binary files
+*.zip
+*.tar.gz
+*.rar

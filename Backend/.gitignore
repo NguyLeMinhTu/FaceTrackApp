@@ -1,0 +1,33 @@
+# Ignore model weights and other large/binary files
+weights/
+
+# Python related
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.*
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Python packaging
+dist/
+build/
+*.egg-info/
+
+# pytest cache
+.pytest_cache/
+
+# SQLite dev DB
+*.db
+dev.db
